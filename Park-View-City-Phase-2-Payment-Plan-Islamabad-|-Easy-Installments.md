@@ -1,5 +1,6 @@
 # Introduction
 Owning a piece of prime real estate in Islamabad can be an ambitious dream. However, [Park View City Phase 2 Payment Plan Islamabad](https://theleadmarketing.com/park-view-city-phase-2-islamabad/) shatters those barriers with its convenient and accessible payment structure. This plan caters to a wide range of investors, allowing them to secure their plot in this sought-after development.
+![Park View City Phase 2 Payment Plan Islamabad](https://theleadmarketing.com/wp-content/uploads/2024/03/master-plan-1-768x432.jpg)
 
 ## Understanding the Park View City Phase 2 Payment Plan Islamabad
 The Park View City Phase 2 Payment Plan Islamabad offers a straightforward approach to property ownership. Here's a breakdown of the key features:
